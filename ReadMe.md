@@ -23,10 +23,8 @@ PvPEnhanced: Plugin per migliorare il combattimento PvP
 ServerOptimizer: Tool per ottimizzare le performance dei server
 
 **📫 Contatti**
-
 **📧 Email:** info@libuttienrico.it
 **🌐 Sito web:** libuttienrico.it
-**📱 Telefono:** +39 346 756 3509
 📍 Milano
 
 
