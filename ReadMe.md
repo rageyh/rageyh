@@ -4,7 +4,7 @@ zRageyh_
 Ciao! Sono Enrico, sviluppatore appassionato di plugin per Minecraft. Mi dedico alla creazione di soluzioni innovative per server, sviluppo di sistemi custom e ottimizzazione delle performance di gioco.
 💼 Esperienza
 
-**Developer @ MetaMc (Attuale)**
+**Developer @ Smallville70 (Attuale)**
 
 **Ex Developer @ Waraccademy**
 
